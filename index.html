@@ -11,13 +11,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
 
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5KZK4TJ7');</script>
-<!-- End Google Tag Manager -->
+
 
   <meta charset="UTF-8" />
   <title>شركة الفهد لنقل الأثاث | أفضل شركة نقل عفش بالقاهرة</title>
@@ -100,11 +94,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         animation: wiggle 0.5s ease-in-out infinite;
     }
 
-    /* ---------- Modal Animation ---------- */
-    .modal-enter { opacity: 0; transform: scale(0.9); }
-    .modal-enter-active { opacity: 1; transform: scale(1); transition: opacity 300ms, transform 300ms; }
-    .modal-exit { opacity: 1; }
-    .modal-exit-active { opacity: 0; transform: scale(0.9); transition: opacity 300ms, transform 300ms; }
+    @media (max-width: 640px) {
+      #side-reviews { top: auto; bottom: 86px; transform: none; right: 8px; width: 164px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-ring { animation: none; }
+    }
 
     /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; }
@@ -150,7 +145,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#articles" class="hover:text-amber-600 transition-colors">المدونة</a>
         <a href="#testimonials" class="hover:text-amber-600 transition-colors">التقييمات</a>
         <!-- CALL ACTION -->
-        <button onclick="openCallModal()" 
+        <button onclick="window.location.href='tel:01099493225'" 
            class="bg-indigo-900 hover:bg-indigo-800 text-white px-5 py-2.5 rounded-full text-xs flex items-center gap-2 transition-all shadow-lg hover:shadow-indigo-900/30">
           <i class="fas fa-phone text-xs -scale-x-100 text-amber-400"></i>
           <span>إتصل الان واعرف أسعارنا</span>
@@ -174,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#testimonials" class="block py-2 border-b border-slate-50 hover:text-amber-600">آراء العملاء</a>
       <a href="#faq" class="block py-2 border-b border-slate-50 hover:text-amber-600">الأسئلة الشائعة</a>
       <!-- CALL ACTION MOBILE -->
-      <button onclick="openCallModal()"
+      <button onclick="window.location.href='tel:01099493225'"
          class="mt-4 inline-flex items-center justify-center gap-2 w-full bg-indigo-900 hover:bg-indigo-800 text-white px-4 py-3 rounded-xl transition-colors shadow-md">
         <i class="fas fa-phone text-sm -scale-x-100 text-amber-400"></i>
         <span>إتصل الان واعرف أسعارنا</span>
@@ -229,7 +224,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             نضمن لك تجربة نقل خالية من المتاعب. فريق محترف، سيارات مغلقة، ومتابعة لحظة بلحظة حتى تستلم بيتك الجديد جاهزاً.
           </p>
           <div class="flex flex-wrap gap-4 fade-up show delay-400">
-            <button onclick="openCallModal()"
+            <button onclick="window.location.href='tel:01099493225'"
                class="bg-amber-500 hover:bg-amber-600 text-slate-900 px-8 py-4 rounded-xl text-base font-bold flex items-center gap-3 shadow-[0_0_20px_rgba(245,158,11,0.4)] transition-transform hover:scale-105">
               <i class="fas fa-phone text-lg -scale-x-100"></i>
               <span>إتصل الان واعرف أسعارنا</span>
@@ -259,7 +254,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             أحدث أوناش رفع الأثاث في مصر. نصل للأدوار الشاهقة والمداخل الضيقة بدون أي احتكاك أو مخاطرة.
           </p>
           <div class="flex flex-wrap gap-4">
-            <button onclick="openCallModal()"
+            <button onclick="window.location.href='tel:01099493225'"
                class="bg-white text-indigo-900 hover:bg-indigo-50 px-8 py-4 rounded-xl text-base font-bold flex items-center gap-3 shadow-lg transition-transform hover:scale-105">
               <i class="fas fa-phone text-lg -scale-x-100"></i>
               <span>اطلب الونش الآن</span>
@@ -284,7 +279,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             لا تفوت الفرصة. احجز موعد نقلك الآن واستفد من الخصم مع باقة التغليف المجانية للقطع الزجاجية.
           </p>
           <div class="flex flex-wrap justify-center gap-4">
-            <button onclick="openCallModal()"
+            <button onclick="window.location.href='tel:01099493225'"
                class="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-xl text-base font-bold flex items-center gap-3 shadow-lg shadow-red-600/40 transition-transform hover:scale-105">
               <i class="fas fa-phone text-lg -scale-x-100"></i>
               <span>اغتنم العرض 01099493225</span>
@@ -408,7 +403,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     
     <div class="text-center mt-12">
-        <button onclick="openCallModal()" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2">
+        <button onclick="window.location.href='tel:01099493225'" class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2">
             <span>ابدأ الخطوة الأولى الآن</span>
             <i class="fas fa-arrow-left"></i>
         </button>
@@ -439,7 +434,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="text-sm text-slate-600 mb-4 leading-relaxed">
           سيارات مجهزة (صندوق مغلق) بمقاسات 4 و 6 متر. أرضيات مفروشة موكيت لحماية العفش من الاحتكاك أثناء المطبات.
         </p>
-        <button onclick="openCallModal()" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
+        <button onclick="window.location.href='tel:01099493225'" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
           احجز السيارة <i class="fas fa-arrow-left"></i>
         </button>
       </div>
@@ -452,7 +447,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="text-sm text-slate-600 mb-4 leading-relaxed">
           نستخدم "البابلز" للزجاج، الكرتون المقوى للصيني، والاسترتش للكنب والمراتب لضمان عدم وصول الأتربة إليها.
         </p>
-        <button onclick="openCallModal()" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
+        <button onclick="window.location.href='tel:01099493225'" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
           تفاصيل التغليف <i class="fas fa-arrow-left"></i>
         </button>
       </div>
@@ -465,7 +460,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="text-sm text-slate-600 mb-4 leading-relaxed">
           نجار موبيليا محترف لفك وتركيب غرف النوم الرئيسية، غرف الأطفال، المطابخ، والستائر بدقة متناهية.
         </p>
-        <button onclick="openCallModal()" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
+        <button onclick="window.location.href='tel:01099493225'" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
           طلب نجار <i class="fas fa-arrow-left"></i>
         </button>
       </div>
@@ -478,7 +473,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="text-sm text-slate-600 mb-4 leading-relaxed">
           الحل الأمثل للأدوار العليا والسلالم الضيقة. ونش هيدروليكي آمن تماماً يحافظ على العفش والمنقولات من الخدش.
         </p>
-        <button onclick="openCallModal()" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
+        <button onclick="window.location.href='tel:01099493225'" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
           سعر الونش <i class="fas fa-arrow-left"></i>
         </button>
       </div>
@@ -491,7 +486,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="text-sm text-slate-600 mb-4 leading-relaxed">
           فني تكييف متخصص لفك وتركيب التكييفات الاسبليت، شحن الفريون، والصيانة الدورية أثناء النقل.
         </p>
-        <button onclick="openCallModal()" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
+        <button onclick="window.location.href='tel:01099493225'" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
           احجز الفني <i class="fas fa-arrow-left"></i>
         </button>
       </div>
@@ -504,7 +499,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="text-sm text-slate-600 mb-4 leading-relaxed">
           مستودعات آمنة ونظيفة لتخزين عفشك لأي فترة تحتاجها. نظام حماية ضد الحشرات والرطوبة والسرقة.
         </p>
-        <button onclick="openCallModal()" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
+        <button onclick="window.location.href='tel:01099493225'" class="text-xs font-bold text-slate-400 group-hover:text-indigo-900 flex items-center gap-2 uppercase tracking-wide">
           تكلفة التخزين <i class="fas fa-arrow-left"></i>
         </button>
       </div>
@@ -775,7 +770,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
       <!-- Article 1 -->
-      <a href="#" onclick="openCallModal(); return false;" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
+      <a href="#articles" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
         <div class="h-40 overflow-hidden relative">
            <img src="https://ik.imagekit.io/mkek1asn5/al-fahd-saad/نقل_عفش_شامل.webp" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
@@ -788,7 +783,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
 
       <!-- Article 2 -->
-      <a href="#" onclick="openCallModal(); return false;" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
+      <a href="#articles" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
         <div class="h-40 overflow-hidden relative">
            <img src="https://ik.imagekit.io/mkek1asn5/al-fahd-saad/نقل_عفش.webp" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
         </div>
@@ -800,7 +795,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
 
       <!-- Article 3 -->
-      <a href="#" onclick="openCallModal(); return false;" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
+      <a href="#articles" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
         <div class="h-40 overflow-hidden relative">
            <img src="https://ik.imagekit.io/mkek1asn5/al-fahd-saad/نقل_عفش_شامل.webp" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
         </div>
@@ -812,7 +807,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
       
       <!-- Article 4 -->
-      <a href="#" onclick="openCallModal(); return false;" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
+      <a href="#articles" class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 fade-up">
         <div class="h-40 overflow-hidden relative">
            <img src="https://ik.imagekit.io/mkek1asn5/al-fahd-saad/trucks.webp" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
         </div>
@@ -978,7 +973,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </p>
       
       <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
-         <button onclick="openCallModal()" class="bg-indigo-900 hover:bg-indigo-800 text-white text-lg md:text-xl font-bold py-4 px-10 rounded-xl shadow-lg transition-transform hover:scale-105 flex items-center justify-center gap-3 min-w-[280px]">
+         <button onclick="window.location.href='tel:01099493225'" class="bg-indigo-900 hover:bg-indigo-800 text-white text-lg md:text-xl font-bold py-4 px-10 rounded-xl shadow-lg transition-transform hover:scale-105 flex items-center justify-center gap-3 min-w-[280px]">
            <i class="fas fa-phone -scale-x-100"></i>
            <span>إتصل الان واعرف أسعارنا</span>
          </button>
@@ -1031,11 +1026,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </li>
         <li class="flex items-center gap-3">
           <i class="fas fa-phone text-amber-500 -scale-x-100"></i>
-          <button onclick="openCallModal()" class="hover:text-white dir-ltr font-bold text-lg">01114964440</button>
+          <a href="tel:01099493225" class="hover:text-white dir-ltr font-bold text-lg">01099493225</a>
         </li>
         <li class="flex items-center gap-3">
           <i class="fas fa-envelope text-amber-500"></i>
-          <span>01114964440</span>
+          <a href="tel:01099493225" class="hover:text-white dir-ltr font-bold">01099493225</a>
         </li>
       </ul>
     </div>
@@ -1045,60 +1040,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
-<!-- ================== FLOATING CALL BUTTON (UPDATED THEME) ================== -->
-<button onclick="openCallModal()"
-   class="fixed bottom-6 left-6 z-50 flex items-center gap-3 bg-amber-500 hover:bg-amber-600 text-slate-900 px-5 py-4 rounded-full shadow-2xl transition-all hover:-translate-y-1 hover:shadow-amber-500/50 group border-2 border-white">
-  <div class="bg-white rounded-full p-2">
-      <i class="fas fa-phone text-lg animate-ring text-amber-600"></i>
+<!-- ================== FLOATING DIRECT CALL ================== -->
+<a href="tel:01099493225" aria-label="اتصل الآن على 01099493225"
+   class="fixed bottom-5 left-4 sm:left-6 z-50 flex items-center gap-2.5 bg-amber-500 hover:bg-amber-600 text-slate-900 px-4 py-3 rounded-full shadow-xl transition-all hover:-translate-y-1 border-2 border-white">
+  <span class="bg-white rounded-full w-10 h-10 flex items-center justify-center shadow-sm">
+    <i class="fas fa-phone text-lg animate-ring text-amber-600" aria-hidden="true"></i>
+  </span>
+  <span class="text-sm font-black tracking-wide">اتصل الآن <bdi dir="ltr">01099493225</bdi></span>
+</a>
+
+<!-- ================== COMPACT ROTATING CUSTOMER REVIEWS ================== -->
+<aside id="side-reviews" aria-label="10 تقييمات إيجابية من العملاء"
+       class="fixed right-3 top-1/2 -translate-y-1/2 z-40 w-48 sm:w-56 bg-white/95 backdrop-blur rounded-xl border border-amber-200 shadow-lg p-3 text-right">
+  <div class="flex items-center justify-between gap-2 mb-1">
+    <span class="text-[11px] font-black text-slate-800">آراء العملاء</span>
+    <span class="text-amber-500 text-[10px] whitespace-nowrap" aria-label="5 من 5 نجوم">★★★★★</span>
   </div>
-  <span class="text-sm font-black tracking-wide">إتصل الان واعرف أسعارنا</span>
-</button>
+  <p id="side-review-text" class="text-[11px] leading-snug text-slate-600 min-h-[34px]">خدمة ممتازة والتزام بالمواعيد، والعفش وصل سليم.</p>
+  <div class="flex items-center justify-between mt-1">
+    <span id="side-review-place" class="text-[9px] text-slate-400">تقييم عميل</span>
 
-<!-- ================== CALL CONFIRMATION MODAL (KEPT AS IS) ================== -->
-<div id="callModal" class="fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true">
-  <!-- Backdrop -->
-  <div class="absolute inset-0 bg-slate-900/80 backdrop-blur-md transition-opacity" onclick="closeCallModal()"></div>
-  
-  <!-- Modal Content -->
-  <div class="flex items-center justify-center min-h-screen px-4">
-    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-sm p-6 relative z-10 transform scale-95 opacity-0 transition-all duration-300" id="callModalContent">
-      
-      <!-- Close Button -->
-      <button onclick="closeCallModal()" class="absolute top-4 left-4 text-slate-400 hover:text-slate-600 z-20 bg-slate-50 rounded-full w-8 h-8 flex items-center justify-center">
-        <i class="fas fa-times text-lg"></i>
-      </button>
-
-      <!-- Icon & Header -->
-      <div class="text-center mb-6 mt-2">
-          <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 text-green-600 animate-pulse">
-            <i class="fas fa-phone-volume text-4xl -scale-x-100"></i>
-          </div>
-          <h3 class="text-2xl font-black text-slate-900 mb-2">تأكيد الاتصال</h3>
-          <p class="text-slate-600 text-sm leading-relaxed max-w-[280px] mx-auto">
-            لضمان أفضل خدمة، يرجى 
-            <span class="font-bold text-green-600">الضغط على الزر أدناه</span>
-            لبدء المكالمة فوراً وتسجيل طلبك.
-          </p>
-      </div>
-
-      <!-- Main Action -->
-      <div class="space-y-4">
-        <!-- The Conversion Button -->
-        <a href="tel:01099493225" onclick="closeCallModal()" 
-           class="group block w-full bg-green-600 hover:bg-green-700 text-white font-black text-lg py-5 rounded-2xl text-center shadow-xl shadow-green-500/40 transition-all hover:scale-[1.02] flex items-center justify-center gap-3 border-2 border-green-500 hover:border-green-600">
-           <span class="group-hover:animate-wiggle"><i class="fas fa-phone -scale-x-100 text-2xl"></i></span>
-           <span>إتصال الآن 01099493225</span>
-        </a>
-        
-       
-        
-        <button onclick="closeCallModal()" class="block w-full text-slate-400 hover:text-slate-600 text-sm py-2">
-          إلغاء
-        </button>
-      </div>
-    </div>
   </div>
-</div>
+</aside>
 
 <!-- ================== SCRIPTS ================== -->
 <script>
@@ -1155,42 +1118,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   },{threshold:0.1});
   fadeEls.forEach(el=>obs.observe(el));
 
-  // --- Call Modal Logic ---
-  const modal = document.getElementById('callModal');
-  const modalContent = document.getElementById('callModalContent');
-
-  function openCallModal() {
-    modal.classList.remove('hidden');
-    // Small delay to allow display:block to apply before opacity transition
-    setTimeout(() => {
-      modalContent.classList.remove('scale-95', 'opacity-0');
-      modalContent.classList.add('scale-100', 'opacity-100');
-    }, 10);
-  }
-
-  function closeCallModal() {
-    modalContent.classList.remove('scale-100', 'opacity-100');
-    modalContent.classList.add('scale-95', 'opacity-0');
-    
-    // Wait for transition to finish before hiding
-    setTimeout(() => {
-      modal.classList.add('hidden');
-    }, 300);
-  }
-
-  // Intercept all "tel:" links just in case standard <a> tags are used elsewhere
-  document.addEventListener('DOMContentLoaded', () => {
-    const callLinks = document.querySelectorAll('a[href^="tel:"]');
-    callLinks.forEach(link => {
-      // Only if not inside the modal itself
-      if (!link.closest('#callModal')) {
-        link.addEventListener('click', (e) => {
-          e.preventDefault();
-          openCallModal();
-        });
-      }
-    });
-  });
+  // --- Compact side reviews: rotate through 10 five-star testimonials ---
+  const sideReviews = [
+    {text:'خدمة ممتازة والتزام بالمواعيد، والعفش وصل سليم.', place:'القاهرة'},
+    {text:'فريق محترم وتغليف مرتب حافظ على كل القطع.', place:'مدينة نصر'},
+    {text:'النقل تم بسرعة ومن غير أي قلق أو تعطيل.', place:'التجمع الخامس'},
+    {text:'الونش سهّل علينا النقل، والتعامل كان راقيًا.', place:'الهرم'},
+    {text:'التزام واضح من أول المعاينة لحد ترتيب الأثاث.', place:'الشيخ زايد'},
+    {text:'تغليف ممتاز واهتمام بالتفاصيل الصغيرة.', place:'حدائق الأهرام'},
+    {text:'وصلوا في الموعد والفريق كان متعاونًا جدًا.', place:'6 أكتوبر'},
+    {text:'تجربة مريحة وسعر مناسب للخدمة المقدمة.', place:'المعادي'},
+    {text:'كل شيء اتنقل بأمان، شكرًا للفريق كله.', place:'الشروق'},
+    {text:'خدمة منظمة وسريعة، أنصح بالتعامل معهم.', place:'القاهرة الجديدة'}
+  ];
+  let sideReviewIndex = 0;
+  const sideReviewText = document.getElementById('side-review-text');
+  const sideReviewPlace = document.getElementById('side-review-place');
+  const sideReviewCount = document.getElementById('side-review-count');
+  setInterval(() => {
+    sideReviewIndex = (sideReviewIndex + 1) % sideReviews.length;
+    const review = sideReviews[sideReviewIndex];
+    sideReviewText.textContent = review.text;
+    sideReviewPlace.textContent = review.place;
+    sideReviewCount.textContent = `${sideReviewIndex + 1} / ${sideReviews.length}`;
+  }, 4500);
 </script>
 
 </body>
